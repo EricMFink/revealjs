@@ -24,18 +24,33 @@ website:
       - section: Civil Procedure
         contents:
         - text: Personal Jurisdiction
-          href: presentations/personal-jurisdiction.qmd
+          href: CivPro/personal-jurisdiction.qmd
       - section: Professional Responsibility
         contents:
-        - text: Attorney Advertising
-          href: presentations/attorney-advertising.qmd
+        - text: Professional Gatekeeping
+          href: PR/gatekeeping.qmd
+        - text: Advertising & Solicitation
+          href: PR/advertising.qmd
+        - text: Attorney Ads
+          href: PR/attorney-ads.qmd
+        - text: Attorney-Client Relationship
+          href: PR/attorney-client.qmd
+        - text: Duty of Care
+          href: PR/competence.qmd
+        - text: Confidentiality & Privileges
+          href: PR/confidentiality.qmd
+        - text: Conflicts of Interest
+          href: PR/conflicts.qmd
+        - text: Duties in Litigation
+          href: PR/litigation.qmd
+        - text: Dealing with Non-Clients
+          href: PR/nonclients.qmd
       - section: Employment Law
         contents:
         - text: Intro to Employment Law
-          href: presentations/intro-to-law-employment.qmd
+          href: EmploymentLaw/intro-to-law-employment.qmd
         - text: Federal Employment Statutes
-          href: presentations/ncba-federal-employment-law.qmd
-
+          href: EmploymentLaw/ncba-federal-employment-law.qmd
 
 format:
   html:
@@ -56,3 +71,13 @@ format:
         <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
         <link rel="shortcut icon" href="https://www.emfink.net/assets/img/favicon.ico">
         <meta name="robots" content="noarchive">
+
+format:
+  metropolis-revealjs: 
+    css: metropolis.css
+    controls: true
+    navigation-mode: vertical
+    incremental: true
+    slide-level: 3
+    slide-number: true
+    embed-resources: true

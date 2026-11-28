@@ -1,0 +1,121 @@
+---
+title: Competence, Diligence, & Communication
+subtitle: Professional Responsibility
+author: Eric M. Fink
+
+format:
+  metropolis-revealjs: 
+    css: metropolis.css
+    controls: true
+    navigation-mode: vertical
+    incremental: true
+    slide-level: 3
+	
+---
+
+## 1. Duty of Competence
+
+### Question 1.1
+
+Anderson is an associate with the law firm of Peterson & Paulson. Peterson & Paulson are the only partners in the firm. Company hired Peterson to sue Competitor, who was selling products with similar names and packaging to Company's products. Peterson assigned Anderson to research the applicable law and draft a complaint. Anderson researched state law, but did not also research federal law. Based on that research, Anderson drafted a complaint asserting only a claim for unfair and deceptive trade practices under state law, which requires proof of intent to deceive. A reasonably competent lawyer would have also identified a potentially stronger claim under federal law, which does not require proof of intent. Peterson filed the complaint as drafted by Anderson, and served as the sole trial counsel. Paulson had no involvement in the case. Following a bench trial, the judge rendered a verdict in favor of Competitor, on the grounds that the evidence presented was insufficient to establish intent. Based on the same evidence presented at trial, Company would have prevailed on the federal claim. 
+
+Which of the lawyers, if any, may be subject to discipline for breach of the duty of competence under MRPC Rule 1.1? 
+
+a. Anderson only
+b. Anderson and Peterson, but not Paulson
+c. Anderson, Peterson, & Paulson.
+d. None.
+
+### Question 1.2
+
+For many years Attorney has done all of the routine business law work for Corporation. Now Corporation has asked Attorney to represent it in negotiating a contract to supply electronic components to the federal government. Attorney knows nothing about government contract law except that it is a highly specialized field governed by a mass of technical regulations. For which of the following would Attorney be subject to discipline under the MRPC?
+
+a. Declining to represent Corporation, and to charge Corporation a nominal fee for finding Corporation a lawyer who specializes in government contract law.
+b. Agreeing to represent Corporation, provided Corporation consents to the association of a lawyer with experience in government contract law.
+c. Agreeing to represent Corporation, and then subcontracting the legal work to a lawyer with experience in government contract law.
+d. Agreeing to represent Corporation, intending to master the field of government contract law with reasonable speed and efficiency.
+
+### Question 1.3
+
+Client was injured when a physician's assistant improperly treated Client when he was in the hospital for a heart condition. Client consulted with Lawyer about suing the hospital. Lawyer never had handled a medical malpractice case previously, but was confident in her abilities because she had experience in plaintiff's work and in trying civil cases, and planned to educate herself about medical malpractice claims. Accordingly, Lawyer accepted the representation. The case ultimately went to trial, and Lawyer lost the case. Client sued Lawyer for malpractice. Which of the following circumstances likely would demonstrate Lawyer's breach of her duty of competence to Client? Select all that apply: 
+
+a. Lawyer accepting a medical malpractice for the first time. 
+b. Lawyer decided to call only one of expert medical witnesses with whom she had consulted as trial witnesses, when Client believed that the jury would be more impressed if Lawyer called multiple experts. 
+c. Lawyer did not investigate whether any other staff at the hospital witnessed the alleged improper treatment of Client. 
+d. Lawyer did not discover a published regulation governing required staff-to-patient ratios at the hospital. 
+e. Lawyer did not consult with an available expert about staff-patient ratios necessary to ensure reasonably safe medical treatment.
+
+## 2. Attorney as Advisor
+
+### Question 2.1
+
+Lawyer represents ABC Corp. ABC has a very good breach of contract action against one of its regular customers, XYZ Corp. ABC hires Lawyer to sue XYZ. Lawyer advises ABC's president that, “although you have a great lawsuit and I'm prepared to file the complaint, I do not think it is a wise business decision for you to sue a regular customer?" 
+
+Did Lawyer act properly?
+
+### Question 2.2
+
+A lawyer has represented Monolith, Incorporated for a number of years. She receives a call from the general counsel for Monolith, an experienced attorney who is a highly sophisti cated consumer of legal services. The general counsel asks the lawyer, "may we compensate an official of a foreign government for his consulting services in connection with our export of products into his country. Don't preach to me — I just want technical legal advice on that question.” Which of the following statements most accurately reflects the lawyer's options under the Model Rules of Professional Conduct? 
+
+a. The lawyer may always give clients technical legal advice if the client is clear that this is all the client wants. 
+b. The lawyer must not accept the question at face value but instead must probe the client's plan to see if more detailed advice is necessary. 
+c. The lawyer must never give a client just technical legal advice. 
+d. The lawyer may accept the request at face value and give just the technical legal advice requested. 
+
+### Question 2.3
+
+Attorney specializes in prenuptial agreements. Her client, Client is a divorced mother of two girls. Client is about to marry Pat, the single parent of two much younger boys. Client instructs Attorney to write a prenuptial agreement that will require Pat to fund the girls' higher education fully (including graduate or professional school), regardless of the girls' other means and regardless of Pat's ability to provide for his boys. Which of the following statements most accurately describes Attorney's options under the Model Rules of Professional Conduct? 
+
+a. Attorney may but need not counsel Client on the morality of such an agreement. 
+b. Attorney must counsel Client on the morality of such an agreement. 
+c. Attorney may not counsel Client on the morality of the agreement because moral advice is not part of the lawyer's role. 
+d. Attorney must decline to assist Client in making such an agreement. 
+
+### Question 2.4
+
+Lawyer represents A in a child custody dispute. A is the custodial parent of three children. A's former spouse, B, has filed the child custody suit in an attempt to obtain custody of the children. A is a heavy drinker and has had considerable difficulty raising the children. Lawyer advises A: "I think you should seek treatment for your drinking and attend some parenting classes." 
+
+Did Lawyer act properly?
+
+
+## 3. Evaluation for Use by Third Persons 
+
+### Question 3.1
+
+Attorney is defending Star Enterprises, Inc. (SEI) in a civil case in which SEI is accused of fraud. Meanwhile, SEI is applying to a local bank for an extension on its line of credit, and SEI has asked Attorney to prepare and deliver a written report to the bank about the transaction that was allegedly fraudulent. Which of the following statements most accurately describes the lawyer's options under the Model Rules of Professional Conduct? 
+
+a. Attorney may prepare and deliver the evaluation with the informed consent of his client. 
+b. Attorney may not perform the evaluation for the bank because doing so is incompatible with his role as advocate for SEI. 
+c. Attorney may perform and deliver the evaluation to the bank as long as the report does not affect SEI's interests materially and adversely.
+d. Attorney may not prepare and deliver the evaluation to the bank because he would be revealing information relating to the representation of his client. 
+
+### Question 3.2
+
+Lawyer, a partner in the Smith Law Firm, represents ABC Corp. in tax matters. ABC works with other companies (“customers") to reduce their income tax exposure. ABC has created a new type of transaction which purportedly has significant tax advantages. ABC would like to market this new transaction to its customers. In order to make the new transaction more appealing to customers, ABC has asked Lawyer to prepare an opinion letter in which Lawyer opines on the tax advantages. ABC will give this opinion letter to customers and potential customers. 
+
+- May Lawyer prepare the opinion letter?
+- What should Lawyer do if she disagrees with ABC as to the tax advantages of the new transaction?
+
+### Question 3.3
+
+Attorney has been asked by a client to undertake a title search and provide an opinion to third parties about the marketability of her client's property. Under the Model Rules of Professional Conduct, which of the following statements most accurately describes Attorney's duties to the third parties? 
+
+a. Attorney has the same duties to the third parties that Attorney would have to a client because Attorney knows that the third parties are relying upon Attorney's opinion. 
+b. Attorney's duties to third parties are governed by other law and not the Rules of Professional Conduct. 
+c. Attorney has only the duty not to make a false statement of material fact to the third parties. 
+d. Attorney has no duties to the third parties because they are not clients. 
+
+
+
+## 4. Malpractice
+
+### Question 4.1
+
+Anderson is an associate with the law firm of Peterson & Paulson. Peterson & Paulson are the only partners in the firm. Company hired Peterson to sue Competitor, who was selling products with similar names and packaging to Company's products. Peterson assigned Anderson to research the applicable law and draft a complaint. Anderson researched state law, but did not also research federal law. Based on that research, Anderson drafted a complaint asserting only a claim for unfair and deceptive trade practices under state law, which requires proof of intent to deceive. A reasonably competent lawyer would have also identified a potentially stronger claim under federal law, which does not require proof of intent. Peterson filed the complaint as drafted by Anderson, and served as the sole trial counsel. Paulson had no involvement in the case. Following a bench trial, the judge rendered a verdict in favor of Competitor, on the grounds that the evidence presented was insufficient to establish intent. Based on the same evidence presented at trial, Company would have prevailed on the federal claim. 
+
+Which of the lawyers, if any, may be liable to Company for malpractice? 
+
+a. Anderson only
+b. Anderson and Peterson, but not Paulson
+c. Anderson, Peterson, & Paulson.
+d. None.

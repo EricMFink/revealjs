@@ -1,5 +1,5 @@
 ---
-title: Attorney Advertising 
+title: Attorney Advertisments 
 subtitle: Professional Responsibility
 author: Eric M. Fink
 
@@ -10,7 +10,7 @@ format:
     navigation-mode: vertical
     incremental: true
     slide-level: 3
-    output-file: attorney-advertising-revealjs.html
+	
 ---
 
 ## Life's Short 
